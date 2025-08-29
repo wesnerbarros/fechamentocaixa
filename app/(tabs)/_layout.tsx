@@ -29,7 +29,8 @@ export default function TabLayout() {
       <Tabs.Screen
         name="index"
         options={{
-          title: 'Soma Caixa',
+
+          title: 'FECHAMENTO CAIXA REDE YPE SJC - Desenvolvido por WESNER BARROS',
           tabBarIcon: ({ color }) => <IconSymbol size={28} name="dollarsign.circle.fill" color={color} />,
         }}
       />
